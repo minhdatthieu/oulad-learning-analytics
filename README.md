@@ -1,4 +1,4 @@
-# Gói Sản Phẩm Nộp Bài — Đề Tài 4: Phân Tích Dữ Liệu Học Tập Trực Tuyến OULAD
+#Đề Tài: Phân Tích Dữ Liệu Học Tập Trực Tuyến OULAD
 
 **Nhóm thực hiện (4 thành viên):** Minh Đạt • Đức Duy • Khắc Đạt • Kỳ Anh
 **Điểm nâng cấp nổi bật:** Thay thế hoàn toàn Slide thuyết trình bằng **Video 3D mô tả Full HD 1080p** (có thuyết minh tiếng Việt, phụ đề, nhạc nền) kèm **Trình xem 3D tương tác trực tiếp** trên trình duyệt.
